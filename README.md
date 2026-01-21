@@ -6,6 +6,9 @@ This Power BI Report provides a detailed analysis of Blinkit's sales data to unc
 ## Dashboard Screenshot
 ![Blinkit Sales Dashboard](BlinkitSales.gif)
 
+🔗 **Live Dashboard:** [View Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiMjYxZmY3YzItOTAyNy00ODFkLWI0MDEtNzNlZDkyOWU2YzgzIiwidCI6IjVmZjFhNjdjLTEwZmItNDMzNy04ZTEzLWI2NTI0M2IxMTA1NiJ9&pageName=4d0d5b7070bd563abb3e)  
+
+
 ## Report vs. Dashboard
 This project is a **Power BI Report** consisting of a single, highly interactive page. While often referred to as a dashboard in common parlance, it is technically a report as it contains multiple visualizations and interactive slicers within a single `.pbix` file.
 
